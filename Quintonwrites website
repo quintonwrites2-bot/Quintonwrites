@@ -1,0 +1,246 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUINTONWRITES | Do you</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600&display=swap');body {
+  margin: 0;
+  background: linear-gradient(180deg, #0f0f0f, #1a1a1a);
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+header {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  animation: fadeIn 2s ease forwards;
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #aaa;
+  margin: 10px 0 40px 0;
+}
+
+.btn {
+  text-decoration: none;
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 12px 28px;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+section {
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 5px;
+}
+
+.contact a {
+  display: block;
+  color: #fff;
+  margin: 8px 0;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact a:hover {
+  color: #999;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>QUINTONWRITES</h1>
+    <p><em>Do you.</em></p>
+    <a href="#work" class="btn">See my work</a>
+  </header>  <section id="about">
+    <h2>About</h2>
+    <p>I’m Quinton — a copywriter who writes like he means it. I don’t have a “niche.” I write what needs to be written. Sales pages, bios, captions, ads, scripts — all of it. Real words. Real emotion.</p>
+  </section>  <section id="work">
+    <h2>Work</h2>
+    <p>Coming soon — ad copy, social captions, short scripts, and website copy samples.</p>
+  </section>  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <a href="https://instagram.com/yourhandle" target="_blank">Instagram</a>
+    <a href="mailto:youremail@example.com">Email</a>
+    <a href="https://wa.me/yourwhatsapp">WhatsApp</a>
+  </section>
+</body>
+</html>
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUINTONWRITES | Do you</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600&display=swap');body {
+  margin: 0;
+  background: linear-gradient(180deg, #0f0f0f, #1a1a1a);
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+header {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  animation: fadeIn 2s ease forwards;
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #aaa;
+  margin: 10px 0 40px 0;
+}
+
+.btn {
+  text-decoration: none;
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 12px 28px;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+section {
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 5px;
+}
+
+.work-sample {
+  margin: 30px 0;
+  padding: 20px;
+  background: #121212;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.work-sample:hover {
+  background: #1d1d1d;
+}
+
+.work-sample h3 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 8px;
+}
+
+.work-sample p {
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.contact a {
+  display: block;
+  color: #fff;
+  margin: 8px 0;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact a:hover {
+  color: #999;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>QUINTONWRITES</h1>
+    <p><em>Do you.</em></p>
+    <a href="#work" class="btn">See my work</a>
+  </header>  <section id="about">
+    <h2>About</h2>
+    <p>I’m Quinton — a copywriter who writes like he means it. I don’t have a “niche.” I write what needs to be written. Sales pages, bios, captions, ads, scripts — all of it. Real words. Real emotion.</p>
+  </section>  <section id="work">
+    <h2>Work</h2><div class="work-sample">
+  <h3>Ad Copy — Coffee Brand</h3>
+  <p>Morning isn’t real until your first sip hits. We don’t roast beans — we summon focus. 100% Arabica, 0% small talk.</p>
+</div>
+
+<div class="work-sample">
+  <h3>Social Caption — Fitness Coach</h3>
+  <p>Discipline isn’t motivation’s cousin. It’s its killer. Show up. Sweat. Repeat.</p>
+</div>
+
+<div class="work-sample">
+  <h3>Website Headline — Startup Landing Page</h3>
+  <p>Big ideas deserve better words. Turn vision into voice — and browsers into believers.</p>
+</div>
+
+<div class="work-sample">
+  <h3>Short Script — Personal Brand Video</h3>
+  <p>You don’t need to be loud to be heard. Just honest. And consistent. The right people will find the frequency.</p>
+</div>
+
+  </section>  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <a href="https://instagram.com/yourhandle" target="_blank">Instagram</a>
+    <a href="mailto:youremail@example.com">Email</a>
+    <a href="https://wa.me/yourwhatsapp">WhatsApp</a>
+  </section>
+</body>
+</html>
